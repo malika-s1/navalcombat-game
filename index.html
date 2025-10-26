@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Морской бой</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+  <h1>Naval Combat</h1>
+  <div class="game-container">
+    <div class="board-container">
+      <h2>Мой флот</h2>
+      <div id="player-board" class="board"></div>
+    </div>
+
+    <div class="board-container">
+      <h2>Флот противника</h2>
+      <div id="computer-board" class="board"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="rotate">Повернуть корабль</button>
+    <button id="start">Начать бой</button>
+    <button id="reset">Сбросить</button>
+  </div>
+
+  <div id="message" class="message"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
